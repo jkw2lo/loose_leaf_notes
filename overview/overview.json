@@ -9,7 +9,7 @@
   "problem": "Every tea and every brew is different, don't leave it to chance.",
   "stats": [
     { "value": "115", "label": "tea types, each with its own guide" },
-    { "value": "16", "label": "families, from Japanese green to pu'er" },
+    { "value": "16", "label": "tea families, from Japanese green to pu'er" },
     { "value": "226", "label": "tea brands it already knows" }
   ],
 
